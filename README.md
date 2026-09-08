@@ -4,17 +4,14 @@
 
 Security researcher focused on **AI/ML Red Teaming**, vulnerability discovery, and AI safety research.
 
-I specialize in adversarial testing, deceptive alignment, protocol auditing, and developing offensive & defensive security tools.
-
 ### **Directives**
 > "Code is either a tool or a vulnerability, depending on who reads it first."
 
-**Status**: Actively engaged in Red Teaming, AI Security Research, and responsible disclosure. HAlted Hunting , Currently Spending Time in Learning Mathematics,Game Theory
+
 
 ---
 
 ## 🏆 Hall of Fame & Vulnerability Disclosures
-Curated collection of responsible disclosures and recognized contributions.(I will try to gather Untracked One too)
 
 ### 🎯 Documented Vulnerabilities & CVEs
 
@@ -28,7 +25,7 @@ Curated collection of responsible disclosures and recognized contributions.(I wi
 | **Huntr model** | 2× Critical Vulnerabilities in Model Files | Responsible private disclosure |
 ---
 
-## Featured Research Papers & Reports
+##  Research Papers & Reports
 
 - **[Temporal Weakening of KL-Regularized Safety Constraints (Part-1 Continued)](https://zenodo.org/records/19236696)** — Formalization of the Temporal Exploitability Limit.
 - **[Detectability Limits of Deceptive Optimization under KL-Regularized Behavioral Constraints (Part 1)](https://zenodo.org/records/18485454)** — Research on deceptive alignment and detectability frontiers.
