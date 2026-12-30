@@ -23,7 +23,7 @@ Security researcher focused on **AI/ML Red Teaming**, vulnerability discovery, a
 | **Substack** | OAuth Account Takeover (ATO) | [Substack Hall of Fame](https://substack.com/hall-of-fame) |
 | **University of Texas** | Information Disclosure | [UT Austin Security HoF](https://security.utexas.edu/hall-of-fame) |
 | **Huntr model** | 2× Critical Vulnerabilities in Model Files | Responsible private disclosure |
-| **openswarm** | Unauthenticated LAN Exposure of Burp MCP | [Issue #1 (Fixed)](https://github.com/manojxshrestha/openswarm/issues/1) |
+| **openswarm** | Unauthenticated LAN Exposure of Burp MCP | [Report)](https://github.com/manojxshrestha/openswarm/security/advisories/GHSA-mm7f-crrc-jc4c) |
 ---
 
 ##  Research Papers & Reports
