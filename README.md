@@ -23,7 +23,7 @@ Security researcher focused on **AI/ML Red Teaming**, vulnerability discovery, a
 | **Substack** | OAuth Account Takeover (ATO) | [Substack Hall of Fame](https://substack.com/hall-of-fame) |
 | **University of Texas** | Information Disclosure | [UT Austin Security HoF](https://security.utexas.edu/hall-of-fame) |
 | **Huntr model** | 2× Critical Vulnerabilities in Model Files | Responsible private disclosure |
-| **openswarm** | Unauthenticated LAN Exposure of Burp MCP | [](https://github.com/manojxshrestha/openswarm/security/advisories/GHSA-mm7f-crrc-jc4c) |
+| **openswarm** | Unauthenticated LAN Exposure of Burp MCP | [LINK](https://github.com/manojxshrestha/openswarm/security/advisories/GHSA-mm7f-crrc-jc4c) |
 | **Sakhiya** | Heap OOB Write & Global OOB Read via unvalidated float `cfg.*` in `.skv` file | [GHSA-pw5w-pm5x-9qrf](https://github.com/NikitHamal/Sakhiya/security/advisories/GHSA-pw5w-pm5x-9qrf) |
 ---
 
