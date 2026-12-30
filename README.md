@@ -18,12 +18,13 @@ Security researcher focused on **AI/ML Red Teaming**, vulnerability discovery, a
 | Target / Vendor | Vulnerability Type | Reference / Impact |
 |-----------------------------|---------------------------------------------|--------------------|
 | **TechPSC** | Access-Control Bypass ,<br> MASS PII Leak | [TechPSC Hall of Fame](https://techpsc.com/hall-of-fame/) |
-| **Draw.io (jgraph/drawio)** | Data exfiltration & Stored XSS | [CVE-2026-46642](https://github.com/jgraph/drawio/security/advisories/GHSA-fqhg-287p-c6vf) |
+| **Draw.io** | Data exfiltration & Stored XSS | [CVE-2026-46642](https://github.com/jgraph/drawio/security/advisories/GHSA-fqhg-287p-c6vf) |
 | **SAP** | Account Takeover (ATO) | [Security Advisory](https://www.sap.com/documents/2022/02/089613a0-167e-0010-bca6-c68f7e60039b.html) |
 | **Substack** | OAuth Account Takeover (ATO) | [Substack Hall of Fame](https://substack.com/hall-of-fame) |
 | **University of Texas** | Information Disclosure | [UT Austin Security HoF](https://security.utexas.edu/hall-of-fame) |
 | **Huntr model** | 2× Critical Vulnerabilities in Model Files | Responsible private disclosure |
 | **openswarm** | Unauthenticated LAN Exposure of Burp MCP | [Report)](https://github.com/manojxshrestha/openswarm/security/advisories/GHSA-mm7f-crrc-jc4c) |
+| **Sakhiya** | Heap OOB Write & Global OOB Read via unvalidated float `cfg.*` in `.skv` file | [GHSA-pw5w-pm5x-9qrf](https://github.com/NikitHamal/Sakhiya/security/advisories/GHSA-pw5w-pm5x-9qrf) |
 ---
 
 ##  Research Papers & Reports
