@@ -25,6 +25,7 @@ Security researcher focused on **AI/ML Red Teaming**, vulnerability discovery, a
 | **Huntr model** | 2× Critical Vulnerabilities in Model Files | Responsible private disclosure |
 | **openswarm** | Unauthenticated LAN Exposure of Burp MCP | [GHSA-mm7f-crrc-jc4c](https://github.com/manojxshrestha/openswarm/security/advisories/GHSA-mm7f-crrc-jc4c) |
 | **Sakhiya** | Heap OOB Write & Global OOB Read via unvalidated float `cfg.*` in `.skv` file | [GHSA-pw5w-pm5x-9qrf](https://github.com/NikitHamal/Sakhiya/security/advisories/GHSA-pw5w-pm5x-9qrf) |
+| **akshar** | Vote Fingerprint Spoofing via `User-Agent` Header to Bypass Community Verification | [GHSA-5w9q-64xq-72jq](https://github.com/Rajsitaula/akshar/security/advisories/GHSA-5w9q-64xq-72jq) |
 ---
 
 ##  Research Papers & Reports
